@@ -213,6 +213,8 @@ msgid "{0} of {1} left"
 msgstr "{0} di {1} rimanenti"
 
 #. placeholder {0}: entry.label
+#. placeholder {0}: titles[role]
+#: apps/web/src/pages/model-settings/media-model-settings.tsx
 #: apps/web/src/pages/settings/OrganizationModelsSettings.tsx
 msgid "{0} options"
 msgstr "{0} opzioni"
@@ -590,6 +592,10 @@ msgstr "{name} (impossibile leggere)"
 #: apps/web/src/pages/settings/UsageSettingsPanel.tsx
 msgid "{name} (deleted)"
 msgstr "{name} (eliminato)"
+
+#: packages/i18n/src/computer-usage.ts
+msgid "{name} (experimental)"
+msgstr ""
 
 #: apps/mobile/lib/thread/send/thread-attachments.ts
 msgid "{name} (max {count} attachments)"
@@ -1221,6 +1227,11 @@ msgstr "Token di accesso (facoltativo)"
 
 #. js-lingui-explicit-id
 #: packages/i18n/src/avatar-messages.ts
+msgid "Accessories"
+msgstr ""
+
+#. js-lingui-explicit-id
+#: packages/i18n/src/avatar-messages.ts
 msgid "Accessory"
 msgstr "Accessorio"
 
@@ -1835,6 +1846,7 @@ msgstr "Consenti in questo spazio"
 msgid "Allow microphone access in your device or browser settings."
 msgstr "Consenti l'accesso al microfono nelle impostazioni del dispositivo o del browser."
 
+#: apps/mobile/lib/calls/live-voice-client.ts
 #: apps/mobile/lib/voice/voice-clip.ts
 msgid "Allow microphone access to call a bot."
 msgstr "Consenti l'accesso al microfono per chiamare un bot."
@@ -3267,6 +3279,10 @@ msgstr "Cambia server"
 msgid "Changelog"
 msgstr "Note di rilascio"
 
+#: packages/i18n/src/computer-usage.ts
+msgid "Changes apply the next time the computer starts. Optional browsers download on first use and have separate sign-ins."
+msgstr ""
+
 #: apps/web/src/pages/settings/AccountSettingsOverlay.tsx
 msgid "Changing…"
 msgstr "Modifica in corso…"
@@ -3442,7 +3458,6 @@ msgstr "Scegli una forma, un colore per il bot o carica un'immagine"
 
 #: apps/mobile/app/(settings)/models.tsx
 #: apps/mobile/components/models/compatible-endpoint-form.tsx
-#: apps/mobile/components/models/media-model-settings.tsx
 #: apps/mobile/lib/composer/composer-model.ts
 #: apps/web/src/components/models/FoundModelPicker.tsx
 #: apps/web/src/pages/model-settings/compatible-model-fields.tsx
@@ -3886,6 +3901,12 @@ msgstr "Scrivi"
 #: apps/web/src/pages/shell/bots/bot-panel.tsx
 msgid "Computer"
 msgstr "Computer"
+
+#: apps/mobile/app/(settings)/space.tsx
+#: apps/web/src/pages/settings/SpaceBrowserSetting.tsx
+#: packages/i18n/src/computer-usage.ts
+msgid "Computer browser"
+msgstr ""
 
 #: apps/web/src/pages/shell/computers/use-computer-controls.tsx
 #: packages/i18n/src/computer-preview.ts
@@ -4541,6 +4562,11 @@ msgstr "Impossibile annullare gli inviti"
 msgid "Could not change"
 msgstr "Impossibile modificare"
 
+#: apps/mobile/app/(settings)/space.tsx
+#: apps/web/src/pages/settings/SpaceBrowserSetting.tsx
+msgid "Could not change browser"
+msgstr ""
+
 #: apps/mobile/components/computers/computer-size-row.tsx
 #: apps/web/src/components/computers/CloudComputerSizes.tsx
 msgid "Could not change computer size"
@@ -4649,6 +4675,10 @@ msgstr "Impossibile connettere questo provider"
 msgid "Could not connect this voice provider"
 msgstr "Impossibile connettere questo provider vocale"
 
+#: apps/mobile/lib/calls/live-voice-client.ts
+msgid "Could not connect to live voice."
+msgstr ""
+
 #: apps/mobile/app/computer.tsx
 #: apps/web/src/pages/shell/computers/use-computer-controls.tsx
 #: apps/web/src/pages/shell/computers/use-computer.tsx
@@ -4682,6 +4712,7 @@ msgstr "Impossibile connettersi. Ricomincia dal tuo client MCP."
 #: apps/web/src/components/settings/ApiKeysSettings.tsx
 #: apps/web/src/components/settings/TrustedLinkSitesSettings.tsx
 #: apps/web/src/lib/auth/account-security.ts
+#: apps/web/src/lib/auth/browser-sign-in.ts
 #: apps/web/src/lib/auth/sso-flow.ts
 #: apps/web/src/pages/auth/Auth.tsx
 #: apps/web/src/pages/auth/Redeem.tsx
@@ -5828,6 +5859,10 @@ msgstr "Impossibile leggere ad alta voce"
 msgid "Could not speak that."
 msgstr "Impossibile leggerlo ad alta voce."
 
+#: apps/mobile/lib/calls/live-voice-client.ts
+msgid "Could not start live voice audio."
+msgstr ""
+
 #: apps/mobile/app/(settings)/mcp-server.tsx
 #: apps/mobile/components/integrations/use-connection-actions.ts
 msgid "Could not start MCP OAuth"
@@ -6021,6 +6056,10 @@ msgstr "Impossibile verificare la configurazione del computer ({failureMessage})
 #: apps/web/src/pages/model-settings/use-model-connection-form.ts
 msgid "Could not verify local CLI"
 msgstr "Impossibile verificare la CLI locale"
+
+#: apps/mobile/lib/calls/live-voice-client.ts
+msgid "Could not verify voice consent."
+msgstr ""
 
 #: apps/mobile/app/(settings)/app-icon.tsx
 #: apps/web/src/pages/settings/AppIconPicker.tsx
@@ -6538,6 +6577,7 @@ msgstr "Rifiutato"
 #: apps/web/src/pages/model-settings/role-model-picker.tsx
 #: apps/web/src/pages/plugins/tool-permissions.tsx
 #: apps/web/src/pages/settings/VoiceSettingsOverlay.tsx
+#: packages/i18n/src/computer-usage.ts
 msgid "Default"
 msgstr "Predefinito"
 
@@ -9236,6 +9276,14 @@ msgstr "Gli aggiornamenti delle attività in tempo reale non sono disponibili."
 msgid "Live update settings"
 msgstr "Impostazioni aggiornamenti in tempo reale"
 
+#: apps/mobile/lib/calls/live-voice-client.ts
+msgid "Live voice audio is unavailable on this device."
+msgstr ""
+
+#: apps/mobile/lib/calls/live-voice-client.ts
+msgid "Live voice connection lost."
+msgstr ""
+
 #: apps/mobile/app/(settings)/general.tsx
 msgid "Live working status"
 msgstr "Stato attività in tempo reale"
@@ -10847,12 +10895,14 @@ msgstr "Nessuno"
 #: apps/mobile/app/(settings)/billing.tsx
 #: apps/mobile/app/(settings)/spending-limit.tsx
 #: apps/mobile/components/cards/ToolQuestionCard.tsx
+#: apps/mobile/components/models/media-model-settings.tsx
 #: apps/mobile/components/settings/spending-limit-row.tsx
 #: apps/mobile/components/vault/vault-item-editor.tsx
 #: apps/mobile/lib/collections/crm-sheets.tsx
 #: apps/web/src/components/billing/SpendingLimitSettings.tsx
 #: apps/web/src/components/messages/ToolQuestionCard.tsx
 #: apps/web/src/components/vault/VaultItemEditor.tsx
+#: apps/web/src/pages/model-settings/media-model-settings.tsx
 #: packages/i18n/src/routine-approval.ts
 msgid "None"
 msgstr "Nessuno"
@@ -12709,6 +12759,7 @@ msgstr "Server MCP remoto"
 #: apps/mobile/app/server.tsx
 #: apps/mobile/app/space-members.tsx
 #: apps/mobile/components/integrations/integration-detail.tsx
+#: apps/mobile/components/models/media-model-settings.tsx
 #: apps/mobile/components/models/model-role-settings.tsx
 #: apps/mobile/components/vault/credential-provider-sheets.tsx
 #: apps/mobile/components/vault/login-fields-editor.tsx
@@ -12722,6 +12773,7 @@ msgstr "Server MCP remoto"
 #: apps/web/src/components/vault/LoginFieldsInput.tsx
 #: apps/web/src/components/vault/VaultItemDetail.tsx
 #: apps/web/src/pages/integrations/McpServerForm.tsx
+#: apps/web/src/pages/model-settings/media-model-settings.tsx
 #: apps/web/src/pages/model-settings/ModelRoleSettings.tsx
 #: apps/web/src/pages/plugins/connector-detail.tsx
 #: apps/web/src/pages/plugins/manage-view.tsx
@@ -13271,6 +13323,7 @@ msgstr "Riprendi notifiche"
 #: apps/web/src/pages/plugins/PluginSubmissionsPanel.tsx
 #: apps/web/src/pages/settings/MemorySettingsOverlay.tsx
 #: apps/web/src/pages/settings/OrganizationModelsSettings.tsx
+#: apps/web/src/pages/settings/SpaceBrowserSetting.tsx
 #: apps/web/src/pages/settings/SpaceSettingOverrides.tsx
 #: apps/web/src/pages/shell/bots/instruction-settings.tsx
 msgid "Retry"
@@ -13511,6 +13564,8 @@ msgid "Same as {botName}"
 msgstr "Come {botName}"
 
 #: apps/mobile/app/(settings)/models.tsx
+#: apps/mobile/components/models/media-model-settings.tsx
+#: apps/web/src/pages/model-settings/media-model-settings.tsx
 #: apps/web/src/pages/model-settings/ModelSettingsOverlay.tsx
 msgid "Same as main model"
 msgstr "Come il modello principale"
